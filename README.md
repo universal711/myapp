@@ -29,18 +29,6 @@ Grafana	http://localhost:3000
 
 Loki API	http://localhost:3100
 
-# Структура проекта
-
-myapp/
-├── app/                    # Исходный код приложения
-├── docker/                # Docker-конфигурации
-├── monitoring/            # Конфигурации мониторинга
-├── logs/                  # Директория для логов (создается автоматически)
-├── requirements.txt       # Зависимости Python
-├── .env.example          # Пример переменных окружения
-├── .dockerignore         # Исключения для Docker
-└── README.md             # Эта документация
-
 # Очистка и перезапуск
 
 # Полная очистка
